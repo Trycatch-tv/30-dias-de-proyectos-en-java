@@ -4,4 +4,5 @@
 -  [Leandro Zappani](https://github.com/lzappani/)
 -  [Edgar Estrada](https://github.com/EdgarEstDo)
 -  [Jetro Mtz](https://github.com/JetroMartinez)
+-  [Omar Ruiz](https://github.com/omarruiz31)
 
