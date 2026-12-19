@@ -18,7 +18,7 @@ Judlup.
 Este es un sencillo programa de 'Hola Mundo' hecho con el lenguaje de programación Java. El repositorio contiene el código fuente, las instrucciones para compilar y ejecutar el programa.
 
 Referencias:
-- Tutorial: [Hello World en Java](https://github.com/LuisJoseSanchez/hello-world-java)
+- Tutorial: [Hello World en Java](https://github.com/LuisJoseSanchez/hrograma de 'Hola Mundo' hecho con el lenguaje de programación Java. El repositorio contiene el código fuente, las instruccioello-world-java)
 - GitHub Repo: [Repo](https://github.com/LuisJoseSanchez/hello-world-java)
 
 ### Día 2: Calculadora básica
