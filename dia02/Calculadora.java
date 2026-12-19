@@ -10,8 +10,14 @@ public class Calculadora {
         int numeroDos = teclado.nextInt();
 
         int suma = numeroUno + numeroDos;
+        int resta = numeroUno - numeroDos;
+        int producto = numeroUno * numeroDos;
+        int division = numeroUno / numeroDos;
 
-        System.out.print(suma);
+        System.out.println("la suma de " + numeroUno + " y " + numeroDos + " es igual a : " + suma);
+        System.out.println("la resta de " + numeroUno + " y " + numeroDos + " es igual a " + resta);
+        System.out.println("la multiplicacion de " + numeroUno + " y " + numeroDos + " es igual a " + producto);
+        System.out.println("la division de " + numeroUno + " y " + numeroDos + " es igual a " + division);
 
         teclado.close();
     }
